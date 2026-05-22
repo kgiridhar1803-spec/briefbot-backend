@@ -1,0 +1,22 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "dependencies": {
+    "@google-cloud/text-to-speech": "^6.4.1",
+    "@google/genai": "^2.5.0",
+    "axios": "^1.16.1",
+    "cheerio": "^1.2.0",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.2",
+    "ffmpeg-static": "^5.3.0",
+    "openai": "^4.104.0",
+    "react-top-loading-bar": "^3.0.2",
+    "recharts": "^3.8.1",
+    "youtube-caption-extractor": "^1.10.2",
+    "youtube-dl-exec": "^3.1.7",
+    "youtube-transcript": "^1.3.1"
+  }
+}
